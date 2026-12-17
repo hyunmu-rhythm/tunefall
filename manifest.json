@@ -1,19 +1,19 @@
 {
-    "version":  "1.6.2",
+    "version":  "1.6.3",
     "files":  [
                   {
                       "where":  "install",
                       "path":  "TUNEFALL.exe",
-                      "size":  108028752,
-                      "sha256":  "e9bd70a39af24407e9a2eb61233b10d9f24171e87a6589f8f90fbd163f86d13d",
-                      "url":  "https://github.com/hyunmu-rhythm/tunefall/releases/download/v1.6.2/install__TUNEFALL.exe"
+                      "size":  108030160,
+                      "sha256":  "da8180cfae7304fadd2932a11d7a4eed4e18f74c27c17e734ccc140e29c06ff3",
+                      "url":  "https://github.com/hyunmu-rhythm/tunefall/releases/download/v1.6.3/install__TUNEFALL.exe"
                   },
                   {
                       "where":  "install",
                       "path":  "uninstall.exe",
-                      "size":  12390941,
-                      "sha256":  "f184d2898ca561f9d89643f8dedbef8ff2ab7ba0dbe21d2ead7ed977b6f49a9d",
-                      "url":  "https://github.com/hyunmu-rhythm/tunefall/releases/download/v1.6.2/install__uninstall.exe"
+                      "size":  12390784,
+                      "sha256":  "6cd0c73b088fc1a3c6f7b5338c33a6113d5fc7dbaed088b6e3e8ce6ef1f9d774",
+                      "url":  "https://github.com/hyunmu-rhythm/tunefall/releases/download/v1.6.3/install__uninstall.exe"
                   },
                   {
                       "where":  "install",
@@ -25,16 +25,16 @@
                   {
                       "where":  "tools",
                       "path":  "generator.exe",
-                      "size":  469467567,
-                      "sha256":  "bffc38bfef9810f5c3abefa2f0b8c1300c56a29b4f41766b661e680c0e5a07e7",
-                      "url":  "https://github.com/hyunmu-rhythm/tunefall/releases/download/v1.6.2/tools__generator.exe"
+                      "size":  469496691,
+                      "sha256":  "073caf4d6b111faab03d4aba05e7371ddd362bf5a8ede9cd60e218c3bb54e8ec",
+                      "url":  "https://github.com/hyunmu-rhythm/tunefall/releases/download/v1.6.3/tools__generator.exe"
                   },
                   {
                       "where":  "tools",
                       "path":  "convert_video.exe",
-                      "size":  8540941,
-                      "sha256":  "aa56d120deeb9fa3f2f4c19983b2f46115485da310ebdf17180d5656e3fccda0",
-                      "url":  "https://github.com/hyunmu-rhythm/tunefall/releases/download/v1.6.2/tools__convert_video.exe"
+                      "size":  8538855,
+                      "sha256":  "03757e77bea94731124b397381a3d83faf6ca1d6518440287ef19c39b7dc5cb2",
+                      "url":  "https://github.com/hyunmu-rhythm/tunefall/releases/download/v1.6.3/tools__convert_video.exe"
                   },
                   {
                       "where":  "tools",
